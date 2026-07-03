@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Uploads / audio
+backend/uploads/
+backend/resume_uploads/
+backend/snapshot_uploads/
+*.mp3
+*.webm
+*.ogg
+*.mp4
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Alembic (keep versions, ignore pyc inside)
+backend/alembic/versions/__pycache__/
